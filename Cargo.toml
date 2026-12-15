@@ -1,0 +1,18 @@
+[package]
+name = "ara915"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 915 Ciência Aberta — checklist de reprodutibilidade, SHA-256, BibTeX e licenças, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara915"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara915"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
