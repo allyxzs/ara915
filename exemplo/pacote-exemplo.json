@@ -1,0 +1,13 @@
+{
+  "aviso": "pacote fictício de exemplo",
+  "titulo": "Efeito de exemplo em dados fictícios",
+  "autores": ["Maria Silva", "João Souza"],
+  "ano": 2026,
+  "licenca": "CC-BY-4.0",
+  "dados_abertos": true,
+  "codigo_aberto": true,
+  "metodos_descritos": true,
+  "preregistro": false,
+  "ambiente_documentado": true,
+  "datasets": ["dados-exemplo.csv"]
+}
