@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3e9d2"/>
+<text x="410" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#4a2f1b">ARA 915 · Ciência Aberta — checklist de reprodutibilidade</text>
+<text x="410" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#7a5a35">pacote de exemplo fictício · completude 87.5% · QUASE LÁ</text>
+<rect x="70" y="140" width="62" height="240" rx="5" fill="#8c3b2e" stroke="#4a2f1b" stroke-width="2"/>
+<rect x="70" y="154" width="62" height="10" fill="#e8d5a8"/>
+<circle cx="101" cy="192" r="15" fill="none" stroke="#fff3d6" stroke-width="3"/>
+<text x="101" y="198" text-anchor="middle" font-size="15" fill="#fff3d6">✓</text>
+<text x="101" y="404" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">Licença</text>
+<text x="101" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">aberta</text>
+<rect x="156" y="140" width="62" height="240" rx="5" fill="#2e6b6b" stroke="#4a2f1b" stroke-width="2"/>
+<rect x="156" y="154" width="62" height="10" fill="#e8d5a8"/>
+<circle cx="187" cy="192" r="15" fill="none" stroke="#fff3d6" stroke-width="3"/>
+<text x="187" y="198" text-anchor="middle" font-size="15" fill="#fff3d6">✓</text>
+<text x="187" y="404" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">Dados</text>
+<text x="187" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">abertos</text>
+<rect x="242" y="140" width="62" height="240" rx="5" fill="#c98a2d" stroke="#4a2f1b" stroke-width="2"/>
+<rect x="242" y="154" width="62" height="10" fill="#e8d5a8"/>
+<circle cx="273" cy="192" r="15" fill="none" stroke="#fff3d6" stroke-width="3"/>
+<text x="273" y="198" text-anchor="middle" font-size="15" fill="#fff3d6">✓</text>
+<text x="273" y="404" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">Código</text>
+<text x="273" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">aberto</text>
+<rect x="328" y="140" width="62" height="240" rx="5" fill="#4a5d8c" stroke="#4a2f1b" stroke-width="2"/>
+<rect x="328" y="154" width="62" height="10" fill="#e8d5a8"/>
+<circle cx="359" cy="192" r="15" fill="none" stroke="#fff3d6" stroke-width="3"/>
+<text x="359" y="198" text-anchor="middle" font-size="15" fill="#fff3d6">✓</text>
+<text x="359" y="404" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">Métodos</text>
+<text x="359" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">descritos</text>
+<rect x="414" y="260" width="62" height="120" rx="5" fill="#6b8c3b" stroke="#4a2f1b" stroke-width="2"/>
+<rect x="414" y="274" width="62" height="10" fill="#e8d5a8"/>
+<text x="445" y="318" text-anchor="middle" font-size="17" fill="#fff3d6">?</text>
+<text x="445" y="404" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">Pré-registro</text>
+<rect x="500" y="140" width="62" height="240" rx="5" fill="#7a4a7e" stroke="#4a2f1b" stroke-width="2"/>
+<rect x="500" y="154" width="62" height="10" fill="#e8d5a8"/>
+<circle cx="531" cy="192" r="15" fill="none" stroke="#fff3d6" stroke-width="3"/>
+<text x="531" y="198" text-anchor="middle" font-size="15" fill="#fff3d6">✓</text>
+<text x="531" y="404" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">Ambiente</text>
+<text x="531" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">documentado</text>
+<rect x="586" y="140" width="62" height="240" rx="5" fill="#a85a2d" stroke="#4a2f1b" stroke-width="2"/>
+<rect x="586" y="154" width="62" height="10" fill="#e8d5a8"/>
+<circle cx="617" cy="192" r="15" fill="none" stroke="#fff3d6" stroke-width="3"/>
+<text x="617" y="198" text-anchor="middle" font-size="15" fill="#fff3d6">✓</text>
+<text x="617" y="404" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">Metadados</text>
+<text x="617" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">completos</text>
+<rect x="672" y="140" width="62" height="240" rx="5" fill="#3b6b8c" stroke="#4a2f1b" stroke-width="2"/>
+<rect x="672" y="154" width="62" height="10" fill="#e8d5a8"/>
+<circle cx="703" cy="192" r="15" fill="none" stroke="#fff3d6" stroke-width="3"/>
+<text x="703" y="198" text-anchor="middle" font-size="15" fill="#fff3d6">✓</text>
+<text x="703" y="404" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">Hashes dos</text>
+<text x="703" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" fill="#4a2f1b">datasets</text>
+<rect x="50" y="380" width="720" height="14" fill="#6b4423"/>
+<rect x="50" y="394" width="720" height="6" fill="#4a2f1b"/>
+<text x="410" y="446" text-anchor="middle" font-size="12" fill="#7a5a35">lombada alta com selo = item cumprido · lombada baixa = faltando · dados de exemplo</text>
+</svg>
