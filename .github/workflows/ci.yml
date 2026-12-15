@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Demo e gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara915
+          ./bin/ara915 demo
+          ./bin/ara915 hash exemplo/dados-exemplo.csv
+          ./bin/ara915 grafico /tmp/ara915-grafico.svg
+          diff assets/grafico.svg /tmp/ara915-grafico.svg
